@@ -1,16 +1,12 @@
-## Hi there 👋
+Hi, I'm Hen
+Cyber security student at See Security College, working toward my first SOC analyst role. Before that I spent five years as an environmental consultant, where I helped companies meet local and international regulations and used Python to automate data preparation.
 
-<!--
-**hencho89/Hencho89** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Projects
+Windows Server Lab: a four-machine Active Directory domain in VMware, with DHCP failover, NAT routing and Group Policy hardening
+Skills
+Windows Server, Active Directory, Group Policy, FortiGate, networking, PowerShell, Python
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning
+SOC training on TryHackMe, preparing for the Security Analyst Level 1 (SAL1) certification
+Linux, preparing for the LPI Linux Essentials certification
+Connect with me on LinkedIn
